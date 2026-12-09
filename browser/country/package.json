@@ -1,6 +1,6 @@
 {
   "name": "@iplookup/country",
-  "version": "1.0.20261208",
+  "version": "1.0.20261209",
   "description": "Browser api to lookup country from IP address",
   "keywords": [
     "location",
